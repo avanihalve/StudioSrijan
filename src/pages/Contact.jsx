@@ -21,6 +21,7 @@ export default function Contact() {
                     user_name: form.name,
                     user_phone: form.phone,
                     message: form.message,
+                    to_email: "studiosrijan@yahoo.com"
                 },
                 "8QH4FpNXE0MugxqMf"
             )
@@ -119,12 +120,12 @@ export default function Contact() {
                     </Typography>
                     <Typography color="text.secondary" mb={3}>
                         <a href="tel:+9340220384" style={{ textDecoration: "none", color: "inherit" }}>
-                            +91 98765 43210
+                            +91 93402-20384
                         </a>
                     </Typography>
                     <Typography mb={3}>
                         <a
-                            href="https://wa.me/9340220384?text=Hi%20I%20want%20to%20know%20about%20your%2020design%20services"
+                            href="https://wa.me/9340220384?text=Hi%20I%20want%20to%20know%20about%20your%20design%20services"
                             target="_blank"
                             style={{
                                 textDecoration: "none",

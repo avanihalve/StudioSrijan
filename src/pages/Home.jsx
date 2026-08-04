@@ -77,7 +77,7 @@ export default function Home() {
           <div>
             <h2 style={heading}>Designing With Purpose</h2>
             <p style={text}>
-              At Studio Srijan, we believe that every space tells a story. Our approach goes beyond aesthetics — we create environments that reflect your personality, lifestyle, and aspirations. With a deep understanding of design principles and a passion for detail, we transform ordinary spaces into extraordinary experiences.
+              At <b>Studio Srijan</b>, we believe that every space tells a story. Our approach goes beyond aesthetics — we create environments that reflect your personality, lifestyle, and aspirations. With a deep understanding of design principles and a passion for detail, we transform ordinary spaces into extraordinary experiences.
 
               From concept to completion, our team carefully curates every element — from materials and textures to lighting and spatial flow. We blend modern sophistication with timeless elegance, ensuring that each project remains relevant and inspiring for years to come.
 

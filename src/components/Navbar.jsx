@@ -35,7 +35,7 @@ function Navbar() {
       <Toolbar
         sx={{
           px: { xs: 2, md: 8 },
-          minHeight: "110px",
+          minHeight: "90px",
           display: "flex",
           justifyContent: "space-between",
         }}
@@ -50,25 +50,62 @@ function Navbar() {
             textDecoration: "none",
           }}
         >
+          {/* Logo */}
           <img
             src="/assets/logo1.png"
-            alt="Srijan Studio"
+            alt="Studio Srijan"
             style={{
-              width: 80,
-              marginRight: 15,
+              width: 90,
+              height: 90,
+              objectFit: "contain",
+              marginRight: 30,
             }}
           />
 
-          <Typography
+          {/* Brand Name */}
+          <Box
             sx={{
-              fontFamily: "Playfair Display, serif",
-              fontSize: "20px",
-              letterSpacing: "2px",
-              color: "#1C1C1C",
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "center",
+              lineHeight: 1,
             }}
           >
-            STUDIO SRIJAN
-          </Typography>
+            <Typography
+              sx={{
+                fontFamily: '"Cormorant Garamond", serif',
+                fontSize: { xs: "20px", md: "35px" },
+                fontWeight: 600,
+                color: "#2B2B2B",
+                letterSpacing: "1px",
+                lineHeight: 1,
+              }}
+            >
+              Studio Srijan
+            </Typography>
+
+            {/* Gold Divider */}
+            <Box
+              sx={{
+                width: { xs: "60px", md: "100px" },
+                height: "2px",
+                bgcolor: "#C8A96A",
+                my: 0.8,
+              }}
+            />
+
+            <Typography
+              sx={{
+                fontFamily: '"Allura", cursive',
+                fontSize: { xs: "18px", md: "24px" },
+                color: "#B66A3C",
+                ml: 1,
+                lineHeight: 1,
+              }}
+            >
+              by Priya Prasad
+            </Typography>
+          </Box>
         </Box>
 
         {/* Mobile Menu */}
